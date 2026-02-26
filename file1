@@ -1,3 +1,4 @@
 echo "login"
-echo "login successfull"
+echo "login successful"
 echo "make changes"
+echo "hello"
